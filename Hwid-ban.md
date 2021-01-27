@@ -1,0 +1,1 @@
+Selamlar programı güvenilir olması açısından açık kaynak kodlu olarak paylaşıyorum indirebilirsiniz
